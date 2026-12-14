@@ -23,7 +23,7 @@
 
 - интегрированная среда разработки для языка программирования Python (Visual Studio),
 - сервис draw.io (https://app.diagrams.net/),
-- библиотеки Tkinter, PyQt, Pygame,
+- библиотека Tkinter,
 - GitHub.
 
 ---
